@@ -6,11 +6,13 @@ My LeetCode solutions in Java, organized by problem and topic.
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 ## Array
 |  |
@@ -20,6 +22,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
 ## Two Pointers
 |  |

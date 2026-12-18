@@ -38,6 +38,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0058-length-of-last-word](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
 ## Sliding Window
 |  |
 | ------- |

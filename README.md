@@ -24,6 +24,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | ------- |
 | [0002-add-two-numbers](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 ## Two Pointers
 |  |
@@ -68,4 +69,12 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

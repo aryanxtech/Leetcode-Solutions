@@ -21,6 +21,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
 | ------- |
@@ -39,6 +40,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## String
 |  |
 | ------- |
@@ -89,4 +91,8 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+## Sorting
+|  |
+| ------- |
+| [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 <!---LeetCode Topics End-->

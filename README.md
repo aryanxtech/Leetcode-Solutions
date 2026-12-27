@@ -9,6 +9,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0002-add-two-numbers](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -26,6 +27,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -77,4 +79,8 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0069-sqrtx) |
+## Number Theory
+|  |
+| ------- |
+| [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 <!---LeetCode Topics End-->

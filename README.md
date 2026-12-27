@@ -20,6 +20,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | ------- |
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Math
 |  |
 | ------- |
@@ -33,6 +34,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,4 +85,8 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Simulation
+|  |
+| ------- |
+| [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 <!---LeetCode Topics End-->

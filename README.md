@@ -35,6 +35,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Hash Table
@@ -48,6 +49,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 ## Sliding Window
 |  |
 | ------- |

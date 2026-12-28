@@ -20,6 +20,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | ------- |
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Math
@@ -94,5 +95,6 @@ My LeetCode solutions in Java, organized by problem and topic.
 ## Sorting
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 <!---LeetCode Topics End-->

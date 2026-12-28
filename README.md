@@ -19,6 +19,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -36,6 +37,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Hash Table
@@ -82,6 +84,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Newton's Method
 |  |
 | ------- |

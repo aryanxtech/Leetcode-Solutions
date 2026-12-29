@@ -22,6 +22,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Math
@@ -40,6 +41,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Hash Table
 |  |
@@ -103,5 +105,6 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
+| [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 <!---LeetCode Topics End-->

@@ -27,6 +27,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
+| [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
@@ -51,6 +52,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Hash Table
@@ -119,12 +121,14 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0016-3sum-closest](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0018-4sum) |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
+| [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [3731-find-missing-elements](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Stack
 |  |
 | ------- |
@@ -133,4 +137,8 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->

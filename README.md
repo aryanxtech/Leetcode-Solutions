@@ -24,6 +24,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0018-4sum](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
@@ -48,6 +49,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0018-4sum](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0018-4sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0283-move-zeroes) |
@@ -120,6 +122,7 @@ My LeetCode solutions in Java, organized by problem and topic.
 | [0015-3sum](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0414-third-maximum-number](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -141,4 +144,12 @@ My LeetCode solutions in Java, organized by problem and topic.
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0881-boats-to-save-people) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/aryanxtech/Leetcode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
